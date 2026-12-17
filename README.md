@@ -1,4 +1,3 @@
-## Hi there 👋
 # Olá, eu sou a Geovana! 👋
 
 Estudante de **Desenvolvimento de Software Multiplataforma** na Fatec Osasco e estagiária de TI. Gosto de transformar ideias em aplicações funcionais, explorar bancos de dados, APIs e interfaces bem cuidadas.
