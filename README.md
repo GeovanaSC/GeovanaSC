@@ -1,16 +1,18 @@
 ## Hi there 👋
+# Olá, eu sou a Geovana! 👋
 
-<!--
-**GeovanaSC/GeovanaSC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Desenvolvimento de Software Multiplataforma** na Fatec Osasco e estagiária de TI. Gosto de transformar ideias em aplicações funcionais, explorar bancos de dados, APIs e interfaces bem cuidadas.
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologias e Ferramentas
+- **Linguagens & Web:** JavaScript, TypeScript, Python, C, C++, PHP, HTML5, CSS3, React, Node.js, Express, Tailwind CSS
+- **Bancos de Dados:** SQL Server (T-SQL), MySQL, MongoDB
+- **Ferramentas & Fluxo:** Git, GitHub, Linux, Figma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Em foco
+- Desenvolvimento web front-end e back-end
+- Modelagem e consultas em bancos de dados relacionais e NoSQL
+- Boas práticas de organização de código e versionamento
+
+### 📫 Contato
+- [LinkedIn](https://www.linkedin.com/in/geovana-corrêa-b4a75b2b2)
+- E-mail: gegecorrea30@gmail.com
