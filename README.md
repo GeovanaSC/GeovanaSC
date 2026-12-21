@@ -14,30 +14,8 @@ Estudante de **Desenvolvimento de Software Multiplataforma** na Fatec Osasco e e
 
 ### 🛠️ Tecnologias e Ferramentas
 
-<!-- 3. Cards flutuando suavemente -->
 <p align="center">
-  <img src="./floating-stack.svg" alt="Tecnologias flutuando" width="100%" />
-</p>
-
-<!-- 4. Sistema solar / órbitas animadas -->
-<p align="center">
-  <img src="./orbit-stack.svg" alt="Órbitas de tecnologias da Geovana" width="100%" />
-</p>
-
-**Linguagens & Web**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,c,cpp,php,html,css,react,nodejs,express,tailwind&theme=dark" />
-</p>
-
-**Bancos de Dados**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" />
-</p>
-
-**Ferramentas & Fluxo**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,figma&theme=dark" />
+  <img src="./banner_animado.gif" alt="Linguagens, bancos de dados e ferramentas que uso: JavaScript, TypeScript, Python, C++, PHP, HTML, CSS, React, Node.js, Express, Tailwind, SQL Server, MySQL, MongoDB, Git, GitHub, Linux e Figma" width="100%" />
 </p>
 
 ---
